@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 4</title>
+</head>
+<body>
+
+<h1>Mayor o Menor de Edad</h1>
+
+<input type="number" id="edad" placeholder="Ingrese edad">
+
+<br><br>
+
+<button onclick="evaluar()">Resolver</button>
+
+<h2 id="resultado"></h2>
+
+<script>
+
+function evaluar(){
+
+    let edad = Number(document.getElementById("edad").value);
+
+    if(edad >= 18){
+        document.getElementById("resultado").innerHTML =
+        "Mayor de edad";
+    }else{
+        document.getElementById("resultado").innerHTML =
+        "Menor de edad";
+    }
+}
+
+</script>
+
+</body>
+</html>

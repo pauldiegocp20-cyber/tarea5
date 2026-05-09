@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.menu{
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a{
+    background: #007bff;
+    color: white;
+    padding: 15px;
+    margin: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.menu a:hover{
+    background: #0056b3;
+}
+
+input{
+    padding: 10px;
+    width: 200px;
+}
+
+button{
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
